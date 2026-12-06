@@ -1,4 +1,4 @@
-Efficient String Matching-
+Fast Bulk String Matching-
 Aho-Corasick Algorithm
 
 Project Description
